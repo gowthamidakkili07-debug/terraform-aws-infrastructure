@@ -116,3 +116,6 @@ Review the destruction plan and confirm before proceeding. AWS charges may apply
 ## GitHub Repository
 
 [View AWS Infrastructure Automation Using Terraform](https://github.com/gowthamidakkili07-debug/terraform-aws-infrastructure)
+## Project Documentation
+
+[View Project Documentation – AWS Infrastructure Automation Using Terraform (PDF)](https://github.com/gowthamidakkili07-debug/terraform-aws-infrastructure/blob/main/Project%20Documentation%20%E2%80%93%20AWS%20Infrastructure%20Automation%20Using%20Terraform.pdf)
